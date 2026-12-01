@@ -1,18 +1,1 @@
-# Local secrets. Never commit this file.
-.env
-.env.*
-!.env.example
 
-# Composer dependencies are installed with `composer install`.
-/vendor/
-
-# Runtime data
-/storage/logs/*
-/storage/rate-limits.json
-*.log
-
-# Editor and OS files
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
